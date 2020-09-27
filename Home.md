@@ -1,0 +1,1 @@
+The model is designed to predict the meaning of the word the user entered with examples along with synonyms and antonyms. The model also contains a translator which can translate a given text or a document to the specified language the user entered.
